@@ -73,9 +73,6 @@ def _calculate_inter_nominal(rating):
 def df_counts(mean_rated_df):
     df_counts = mean_rated_df.set_index('gender', append=True).unstack(level=2).video.groupby(level=[0,-1]).count()
     
-    df_counts['age_mean'] = mean_rated_df.groupby(['treatment', 'gender']).age.mean()
-    df_counts['age_std'] = mean_rated_df.groupby(['treatment', 'gender']).age.std()
-    
     return df_counts.round(1)
 
 def reliability_table(rating, retest):
