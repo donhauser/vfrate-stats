@@ -13,7 +13,7 @@ This repository contains the code used for statistical evaluation, data processi
 Clone the repository and install the package locally (including dependencies such as `pandas`) via `setup.py`:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/donhauser/vfrate-stats
 cd vfrate-stats
 pip install -e .
 ```
